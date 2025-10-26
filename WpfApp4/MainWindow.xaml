@@ -1,0 +1,48 @@
+﻿<Window x:Class="WpfApp4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/pic/imagehotel.jpeg" />
+        </Grid.Background>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.5*"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Row="0" Grid.Column="1">
+            <TextBlock Text="Enter check in date" Background="White"  TextAlignment="Center" FontSize="30" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="0" Grid.Column="0">
+            <TextBlock Text="Enter check out date" Background="White"  TextAlignment="Center" FontSize="30" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="1">
+            <Calendar x:Name="arivel" HorizontalAlignment="Center" SelectionMode="SingleDate" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Grid.Column="0">
+            <Calendar x:Name="leave" HorizontalAlignment="Center" SelectionMode="SingleDate" SelectedDatesChanged="c2"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Grid.Column="1">
+            <TextBlock x:Name="text_nights" Text="Nights: 0 " Background="White"  TextAlignment="Center" FontSize="30"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Grid.Column="0">
+            <TextBlock x:Name="text_pay" Text="Payment: 0 " Background="White"  TextAlignment="Center" FontSize="30"/>
+        </StackPanel>
+    </Grid>
+</Window>
